@@ -1,0 +1,341 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+
+body {
+  background: #0a0a0a;
+  background-image: 
+    radial-gradient(circle at 25% 25%, #1a1a2e 0%, transparent 50%),
+    radial-gradient(circle at 75% 75%, #16213e 0%, transparent 50%),
+    linear-gradient(135deg, #0f0f23 0%, #1a1a2e 50%, #16213e 100%);
+  min-height: 100vh;
+  font-family: 'JetBrains Mono', monospace;
+  color: #e0e6ed;
+}
+
+.container {
+  max-width: 900px;
+  padding: 2rem 1rem 8rem 1rem;
+}
+
+.main-title {
+  color: #00d4ff;
+  font-weight: 700;
+  font-size: 2.8rem;
+  text-shadow: 0 0 20px rgba(0, 212, 255, 0.5);
+  letter-spacing: -0.02em;
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.subtitle {
+  color: #8892b0;
+  font-size: 1rem;
+  font-weight: 400;
+  opacity: 0.8;
+}
+
+.modern-card {
+  background: rgba(15, 15, 35, 0.8);
+  border: 1px solid rgba(0, 212, 255, 0.2);
+  border-radius: 8px;
+  box-shadow: 
+    0 8px 32px rgba(0, 0, 0, 0.4),
+    inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(20px);
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.modern-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #00d4ff, transparent);
+  opacity: 0.6;
+}
+
+.modern-card:hover {
+  border-color: rgba(0, 212, 255, 0.4);
+  box-shadow: 
+    0 12px 40px rgba(0, 0, 0, 0.6),
+    0 0 20px rgba(0, 212, 255, 0.1);
+  transform: translateY(-2px);
+}
+
+.card-title {
+  font-weight: 600;
+  color: #ccd6f6;
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 1rem;
+}
+
+.modern-btn {
+  border-radius: 4px;
+  font-weight: 500;
+  padding: 0.6rem 1.2rem;
+  border: 1px solid;
+  transition: all 0.2s ease;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  position: relative;
+  overflow: hidden;
+}
+
+.modern-btn::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.1), transparent);
+  transition: left 0.5s;
+}
+
+.modern-btn:hover::before {
+  left: 100%;
+}
+
+.btn-primary-modern {
+  background: rgba(0, 212, 255, 0.1);
+  border-color: #00d4ff;
+  color: #00d4ff;
+}
+
+.btn-primary-modern:hover {
+  background: rgba(0, 212, 255, 0.2);
+  box-shadow: 0 0 15px rgba(0, 212, 255, 0.3);
+}
+
+.btn-success-modern {
+  background: rgba(0, 255, 127, 0.1);
+  border-color: #00ff7f;
+  color: #00ff7f;
+}
+
+.btn-success-modern:hover {
+  background: rgba(0, 255, 127, 0.2);
+  box-shadow: 0 0 15px rgba(0, 255, 127, 0.3);
+}
+
+.btn-danger-modern {
+  background: rgba(255, 20, 147, 0.1);
+  border-color: #ff1493;
+  color: #ff1493;
+}
+
+.btn-danger-modern:hover {
+  background: rgba(255, 20, 147, 0.2);
+  box-shadow: 0 0 15px rgba(255, 20, 147, 0.3);
+}
+
+.btn-warning-modern {
+  background: rgba(255, 165, 0, 0.1);
+  border-color: #ffa500;
+  color: #ffa500;
+}
+
+.btn-warning-modern:hover {
+  background: rgba(255, 165, 0, 0.2);
+  box-shadow: 0 0 15px rgba(255, 165, 0, 0.3);
+}
+
+.btn-secondary-modern {
+  background: rgba(138, 146, 176, 0.1);
+  border-color: #8a92b0;
+  color: #8a92b0;
+}
+
+.btn-secondary-modern:hover {
+  background: rgba(138, 146, 176, 0.2);
+  box-shadow: 0 0 15px rgba(138, 146, 176, 0.3);
+}
+
+.modern-input {
+  border-radius: 4px;
+  border: 1px solid rgba(0, 212, 255, 0.3);
+  padding: 0.6rem 1rem;
+  transition: all 0.3s ease;
+  background: rgba(15, 15, 35, 0.6);
+  color: #e0e6ed;
+  flex: 1;
+  min-width: 0;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.9rem;
+}
+
+.modern-input:focus {
+  border-color: #00d4ff;
+  box-shadow: 0 0 0 2px rgba(0, 212, 255, 0.2);
+  outline: none;
+  background: rgba(15, 15, 35, 0.8);
+}
+
+.modern-input::placeholder {
+  color: #64748b;
+  font-style: italic;
+}
+
+.task-item {
+  background: rgba(15, 15, 35, 0.4);
+  border: 1px solid rgba(0, 212, 255, 0.1);
+  border-radius: 4px;
+  padding: 1rem;
+  margin-bottom: 0.75rem;
+  transition: all 0.3s ease;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  position: relative;
+}
+
+.task-item::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: linear-gradient(180deg, #00d4ff, #00ff7f);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.task-item:hover {
+  background: rgba(15, 15, 35, 0.6);
+  border-color: rgba(0, 212, 255, 0.3);
+  transform: translateX(4px);
+}
+
+.task-item:hover::before {
+  opacity: 1;
+}
+
+.stats-badge {
+  background: linear-gradient(135deg, rgba(0, 212, 255, 0.2), rgba(0, 255, 127, 0.2));
+  border: 1px solid rgba(0, 212, 255, 0.3);
+  color: #00d4ff;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  font-weight: 600;
+  display: inline-block;
+  margin-bottom: 1rem;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.reset-btn {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  border-radius: 4px;
+  padding: 0.8rem 1.6rem;
+  font-weight: 600;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+  font-size: 0.85rem;
+  z-index: 1000;
+}
+
+.btn-group-modern {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.btn-group-modern .modern-btn {
+  flex: 1;
+  min-width: 100px;
+}
+
+.input-group-modern {
+  display: flex;
+  gap: 0.75rem;
+  align-items: stretch;
+}
+
+.input-group-modern .modern-input {
+  flex: 1;
+}
+
+.input-group-modern .modern-btn {
+  flex-shrink: 0;
+  min-width: 80px;
+}
+
+@media (max-width: 768px) {
+  .reset-btn {
+    bottom: 1rem;
+    right: 1rem;
+    padding: 0.6rem 1.2rem;
+    font-size: 0.8rem;
+  }
+  
+  .container {
+    padding: 1rem 0.5rem 6rem 0.5rem;
+  }
+  
+  .main-title {
+    font-size: 2.2rem;
+  }
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(15, 15, 35, 0.5);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 212, 255, 0.3);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 212, 255, 0.5);
+}
+/* Custom checkbox styling */
+.modern-checkbox {
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border: 2px solid rgba(0, 212, 255, 0.5);
+  border-radius: 3px;
+  background: rgba(15, 15, 35, 0.6);
+  cursor: pointer;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.modern-checkbox:checked {
+  background: rgba(0, 255, 127, 0.2);
+  border-color: #00ff7f;
+}
+
+.modern-checkbox:checked::after {
+  content: '✓';
+  position: absolute;
+  top: -2px;
+  left: 2px;
+  color: #00ff7f;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.task-completed {
+  opacity: 0.6;
+  background: rgba(15, 15, 35, 0.2) !important;
+}
+
+.task-text-completed {
+  text-decoration: line-through;
+  color: #64748b !important;
+}
